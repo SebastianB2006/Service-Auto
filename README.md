@@ -239,7 +239,7 @@ service-auto/
 
 ## Împărțirea sarcinilor
 
-### [Numele tău] – Clienți, vehicule, persistență
+### Banca Sebastian-Florin – Clienți, vehicule, persistență
 - [ ] Clasele `Persoana`, `Client`, `Mecanic`
 - [ ] Ierarhia `Vehicul` (`Autoturism`, `Utilitara`, `Motocicleta`)
 - [ ] `ClientService` (CRUD clienți și vehicule)
@@ -247,7 +247,7 @@ service-auto/
 - [ ] `ServiceState`, `IStateRepository`, `JsonStateRepository`
 - [ ] Teste unitare pentru modelele și serviciile proprii
 
-### [Numele colegei] – Piese, servicii, ordine de lucru, consolă, Host
+### Ardean Elena-Teodora – Piese, servicii, ordine de lucru, consolă, Host
 - [ ] `Piesa`, `PiesaFolosita`, `InventarService`
 - [ ] Ierarhia `ServiciuAuto` (`Revizie`, `Reparatie`, `Diagnoza`)
 - [ ] `OrdinLucru`, `StatusComanda`, `OrdinLucruService`
