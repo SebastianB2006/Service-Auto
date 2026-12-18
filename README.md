@@ -7,8 +7,8 @@ Aplicația simulează activitatea unui service auto: clienți, vehicule, mecanic
 
 | Membru | GitHub | Zonă de responsabilitate |
 |---|---|---|
-| [Numele tău] | [@username1](https://github.com/username1) | Clienți, vehicule, persistență (fișiere) |
-| [Numele colegei] | [@username2](https://github.com/username2) | Piese, servicii, ordine de lucru, consolă, Host |
+| Banca Sebastian-Florin | Elena3009(https://github.com/Elena3009) | Clienți, vehicule, persistență (fișiere) |
+| [Numele colegei] | SebastianB2006(https://github.com/SebastianB2006) | Piese, servicii, ordine de lucru, consolă, Host |
 
 ## Funcționalități
 
